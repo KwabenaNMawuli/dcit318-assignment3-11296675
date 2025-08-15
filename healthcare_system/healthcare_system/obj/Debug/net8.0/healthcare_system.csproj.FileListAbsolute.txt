@@ -1,0 +1,15 @@
+C:\Users\mccly\Desktop\Sem 2\318\dcit318-assignment3-11296675\healthcare_system\healthcare_system\bin\Debug\net8.0\healthcare_system.exe
+C:\Users\mccly\Desktop\Sem 2\318\dcit318-assignment3-11296675\healthcare_system\healthcare_system\bin\Debug\net8.0\healthcare_system.deps.json
+C:\Users\mccly\Desktop\Sem 2\318\dcit318-assignment3-11296675\healthcare_system\healthcare_system\bin\Debug\net8.0\healthcare_system.runtimeconfig.json
+C:\Users\mccly\Desktop\Sem 2\318\dcit318-assignment3-11296675\healthcare_system\healthcare_system\bin\Debug\net8.0\healthcare_system.dll
+C:\Users\mccly\Desktop\Sem 2\318\dcit318-assignment3-11296675\healthcare_system\healthcare_system\bin\Debug\net8.0\healthcare_system.pdb
+C:\Users\mccly\Desktop\Sem 2\318\dcit318-assignment3-11296675\healthcare_system\healthcare_system\obj\Debug\net8.0\healthcare_system.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mccly\Desktop\Sem 2\318\dcit318-assignment3-11296675\healthcare_system\healthcare_system\obj\Debug\net8.0\healthcare_system.AssemblyInfoInputs.cache
+C:\Users\mccly\Desktop\Sem 2\318\dcit318-assignment3-11296675\healthcare_system\healthcare_system\obj\Debug\net8.0\healthcare_system.AssemblyInfo.cs
+C:\Users\mccly\Desktop\Sem 2\318\dcit318-assignment3-11296675\healthcare_system\healthcare_system\obj\Debug\net8.0\healthcare_system.csproj.CoreCompileInputs.cache
+C:\Users\mccly\Desktop\Sem 2\318\dcit318-assignment3-11296675\healthcare_system\healthcare_system\obj\Debug\net8.0\healthcare_system.sourcelink.json
+C:\Users\mccly\Desktop\Sem 2\318\dcit318-assignment3-11296675\healthcare_system\healthcare_system\obj\Debug\net8.0\healthcare_system.dll
+C:\Users\mccly\Desktop\Sem 2\318\dcit318-assignment3-11296675\healthcare_system\healthcare_system\obj\Debug\net8.0\refint\healthcare_system.dll
+C:\Users\mccly\Desktop\Sem 2\318\dcit318-assignment3-11296675\healthcare_system\healthcare_system\obj\Debug\net8.0\healthcare_system.pdb
+C:\Users\mccly\Desktop\Sem 2\318\dcit318-assignment3-11296675\healthcare_system\healthcare_system\obj\Debug\net8.0\healthcare_system.genruntimeconfig.cache
+C:\Users\mccly\Desktop\Sem 2\318\dcit318-assignment3-11296675\healthcare_system\healthcare_system\obj\Debug\net8.0\ref\healthcare_system.dll
